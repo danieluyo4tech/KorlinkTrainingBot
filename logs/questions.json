@@ -544,5 +544,19 @@
     "practical_challenge": "Check the nameplate sticker on any household power strip or electronic device to locate its rated power wattage.",
     "date": "2026-11-20",
     "track": "Solar PV Design and Installation"
+  },
+  {
+    "question": "You need to share a confidential file using a cloud storage link. What is the safest sharing setting?",
+    "options": [
+      "Anyone with the link",
+      "Specific invited people only",
+      "Public on the web",
+      "Allow public editing access"
+    ],
+    "correct_option": 1,
+    "explanation": "Restricting access to specific named individuals ensures that even if the link is leaked or indexed by search engines, unauthorized users cannot open the file. Open links can easily be exposed through shared chat logs or forwarding. Limiting access to authenticated accounts protects sensitive data from accidental public exposure.",
+    "practical_challenge": "Open a document in your cloud storage drive and check its sharing permissions to confirm who has access.",
+    "date": "2026-11-23",
+    "track": "Cybersecurity"
   }
 ]
