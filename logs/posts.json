@@ -761,5 +761,12 @@
     "mode": "evening",
     "track": "Software Engineering",
     "question": "An external server providing live recommendations goes offline. How should your streaming app respond to stay usable?"
+  },
+  {
+    "timestamp": "2026-11-24T14:15:14.908324+01:00",
+    "date": "2026-11-24",
+    "mode": "morning",
+    "track": "Software Engineering",
+    "question": "An external server providing live recommendations goes offline. How should your streaming app respond to stay usable?"
   }
 ]
