@@ -558,5 +558,19 @@
     "practical_challenge": "Open a document in your cloud storage drive and check its sharing permissions to confirm who has access.",
     "date": "2026-11-23",
     "track": "Cybersecurity"
+  },
+  {
+    "question": "An external server providing live recommendations goes offline. How should your streaming app respond to stay usable?",
+    "options": [
+      "Crash the app",
+      "Display fallback content",
+      "Freeze the screen",
+      "Block user login"
+    ],
+    "correct_option": 1,
+    "explanation": "Graceful degradation ensures an application keeps working with reduced features when a background service fails. Instead of breaking completely, the system falls back to default content, keeping the application usable despite partial outages.",
+    "practical_challenge": "Turn on Airplane Mode on your phone while using a news or weather app to observe if it handles the loss of service with a fallback message or cached data.",
+    "date": "2026-11-24",
+    "track": "Software Engineering"
   }
 ]
