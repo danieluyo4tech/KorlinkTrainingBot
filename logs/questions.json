@@ -572,5 +572,19 @@
     "practical_challenge": "Turn on Airplane Mode on your phone while using a news or weather app to observe if it handles the loss of service with a fallback message or cached data.",
     "date": "2026-11-24",
     "track": "Software Engineering"
+  },
+  {
+    "question": "Your smart lights fail to turn on automatically when you pull into your driveway at night. What phone setting usually causes this?",
+    "options": [
+      "High screen brightness",
+      "Battery saver mode",
+      "Mobile hotspot toggle",
+      "Bluetooth audio volume"
+    ],
+    "correct_option": 1,
+    "explanation": "Geofencing relies on your phone's GPS location to trigger automations when you enter a virtual boundary around your home. Phone battery saver or background power optimization modes restrict location tracking for background apps, preventing your smart home app from detecting your arrival.",
+    "practical_challenge": "Check your phone's location settings for your smart home app to confirm whether location access is set to 'Always Allow'.",
+    "date": "2026-11-25",
+    "track": "Smart Home Automation"
   }
 ]
