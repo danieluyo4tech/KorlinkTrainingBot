@@ -586,5 +586,19 @@
     "practical_challenge": "Check your phone's location settings for your smart home app to confirm whether location access is set to 'Always Allow'.",
     "date": "2026-11-25",
     "track": "Smart Home Automation"
+  },
+  {
+    "question": "During a neighborhood blackout, your grid-tied solar system suddenly stops generating power. Why does this happen?",
+    "options": [
+      "Panels overheat without grid",
+      "Protects power line workers",
+      "Panels stop absorbing light",
+      "Inverter runs out of power"
+    ],
+    "correct_option": 1,
+    "explanation": "Grid-tied inverters automatically shut down during a blackout, a safety feature known as anti-islanding. This prevents your solar system from pushing dangerous electricity back into utility lines while repair crews are actively working on them.",
+    "practical_challenge": "Locate your main electrical breaker box and check if the breakers are clearly labeled to show how power can be isolated.",
+    "date": "2026-11-27",
+    "track": "Solar PV Design and Installation"
   }
 ]
