@@ -782,5 +782,12 @@
     "mode": "evening",
     "track": "Solar PV Design and Installation",
     "question": "During a neighborhood blackout, your grid-tied solar system suddenly stops generating power. Why does this happen?"
+  },
+  {
+    "timestamp": "2026-11-27T12:44:14.638634+01:00",
+    "date": "2026-11-27",
+    "mode": "morning",
+    "track": "Solar PV Design and Installation",
+    "question": "During a neighborhood blackout, your grid-tied solar system suddenly stops generating power. Why does this happen?"
   }
 ]
