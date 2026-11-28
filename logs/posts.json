@@ -789,5 +789,12 @@
     "mode": "morning",
     "track": "Solar PV Design and Installation",
     "question": "During a neighborhood blackout, your grid-tied solar system suddenly stops generating power. Why does this happen?"
+  },
+  {
+    "timestamp": "2026-11-28T12:34:11.847198+01:00",
+    "date": "2026-11-28",
+    "mode": "saturday",
+    "track": null,
+    "message": "*KORLINK TECHNOLOGIES*\n\n*SATURDAY NOTE*\n\n*Treating Errors as Information*\n\nWhen a command fails or code throws an exception, it is easy to view the output as an obstacle. In reality, error messages and log files are precise diagnostic tools that explain exactly where system expectations diverged from your configuration. Developing the habit of reading logs systematically—rather than making quick, random changes to see what sticks—is a hallmark of strong technical capability. As you practice this weekend, take time to carefully read the output whenever something breaks. The clarity you need is very often right there in the stack trace."
   }
 ]
