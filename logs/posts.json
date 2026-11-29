@@ -796,5 +796,12 @@
     "mode": "saturday",
     "track": null,
     "message": "*KORLINK TECHNOLOGIES*\n\n*SATURDAY NOTE*\n\n*Treating Errors as Information*\n\nWhen a command fails or code throws an exception, it is easy to view the output as an obstacle. In reality, error messages and log files are precise diagnostic tools that explain exactly where system expectations diverged from your configuration. Developing the habit of reading logs systematically—rather than making quick, random changes to see what sticks—is a hallmark of strong technical capability. As you practice this weekend, take time to carefully read the output whenever something breaks. The clarity you need is very often right there in the stack trace."
+  },
+  {
+    "timestamp": "2026-11-29T12:23:29.532597+01:00",
+    "date": "2026-11-29",
+    "mode": "sunday",
+    "track": null,
+    "message": "*KORLINK TECHNOLOGIES*\n\n*SUNDAY INSPIRATION*\n\n*Renewed Strength for the Week*\n\nAs a new week begins, remember that you do not have to rely solely on your own capacity to achieve your goals. Scripture promises that those who place their trust in the Lord will find fresh strength to keep moving forward without growing weary. As you step into your technical training and studies in the days ahead, rely on His grace to give you steady focus, mental endurance, and peace.\n\n*Bible Reference:* Isaiah 40:31"
   }
 ]
