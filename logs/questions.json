@@ -600,5 +600,19 @@
     "practical_challenge": "Locate your main electrical breaker box and check if the breakers are clearly labeled to show how power can be isolated.",
     "date": "2026-11-27",
     "track": "Solar PV Design and Installation"
+  },
+  {
+    "question": "While waiting at an airport, your phone prompts you to pair with an unknown Bluetooth device. What should you do?",
+    "options": [
+      "Accept the pairing request",
+      "Reject the request immediately",
+      "Turn off mobile data",
+      "Put phone in silent mode"
+    ],
+    "correct_option": 1,
+    "explanation": "Accepting unexpected Bluetooth requests can allow nearby attackers to access your device, read messages, or steal data—tactics known as Bluejacking or Bluesnarfing. Always decline unknown pairing attempts and consider turning off Bluetooth or setting your device to non-discoverable in crowded public places.",
+    "practical_challenge": "Open your phone's Bluetooth settings and check whether your device name is currently visible to nearby devices.",
+    "date": "2026-11-30",
+    "track": "Cybersecurity"
   }
 ]
