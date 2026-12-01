@@ -817,5 +817,12 @@
     "mode": "evening",
     "track": "Software Engineering",
     "question": "Your app freezes for ten seconds while sending a welcome email after registration. How do you fix this delay?"
+  },
+  {
+    "timestamp": "2026-12-01T21:23:59.130900+01:00",
+    "date": "2026-12-01",
+    "mode": "morning",
+    "track": "Software Engineering",
+    "question": "Your app freezes for ten seconds while sending a welcome email after registration. How do you fix this delay?"
   }
 ]
