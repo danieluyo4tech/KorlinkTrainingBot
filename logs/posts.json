@@ -810,5 +810,12 @@
     "mode": "morning",
     "track": "Cybersecurity",
     "question": "While waiting at an airport, your phone prompts you to pair with an unknown Bluetooth device. What should you do?"
+  },
+  {
+    "timestamp": "2026-12-01T06:31:51.505570+01:00",
+    "date": "2026-12-01",
+    "mode": "evening",
+    "track": "Software Engineering",
+    "question": "Your app freezes for ten seconds while sending a welcome email after registration. How do you fix this delay?"
   }
 ]

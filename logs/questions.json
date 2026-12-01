@@ -614,5 +614,19 @@
     "practical_challenge": "Open your phone's Bluetooth settings and check whether your device name is currently visible to nearby devices.",
     "date": "2026-11-30",
     "track": "Cybersecurity"
+  },
+  {
+    "question": "Your app freezes for ten seconds while sending a welcome email after registration. How do you fix this delay?",
+    "options": [
+      "Block email sending",
+      "Use a background job",
+      "Upgrade user internet",
+      "Restart website daily"
+    ],
+    "correct_option": 1,
+    "explanation": "Background jobs move heavy or time-consuming tasks—like generating PDFs or sending emails—out of the main user request path. This allows the website to respond instantly while processing the task quietly in the background.",
+    "practical_challenge": "Export a document as a PDF in Google Docs or Canva, and notice how the app lets you continue working while it prepares your download.",
+    "date": "2026-12-01",
+    "track": "Software Engineering"
   }
 ]
