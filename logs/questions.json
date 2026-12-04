@@ -628,5 +628,19 @@
     "practical_challenge": "Export a document as a PDF in Google Docs or Canva, and notice how the app lets you continue working while it prepares your download.",
     "date": "2026-12-01",
     "track": "Software Engineering"
+  },
+  {
+    "question": "Your roof faces both east and west. What equipment allows panels on both sides to perform at their best?",
+    "options": [
+      "Microinverters",
+      "Thicker electrical cables",
+      "Larger battery bank",
+      "Higher capacity fuses"
+    ],
+    "correct_option": 1,
+    "explanation": "When panels face different directions, they receive peak sunlight at different times. A standard single inverter handles all panels together, while microinverters mounted on each panel allow every panel to optimize its own power production independently.",
+    "practical_challenge": "Look at nearby roofs with solar installations and observe if panels are mounted on different roof slopes or facing multiple directions.",
+    "date": "2026-12-04",
+    "track": "Solar PV Design and Installation"
   }
 ]

@@ -824,5 +824,12 @@
     "mode": "morning",
     "track": "Software Engineering",
     "question": "Your app freezes for ten seconds while sending a welcome email after registration. How do you fix this delay?"
+  },
+  {
+    "timestamp": "2026-12-04T04:54:28.830653+01:00",
+    "date": "2026-12-04",
+    "mode": "morning",
+    "track": "Solar PV Design and Installation",
+    "question": "Your roof faces both east and west. What equipment allows panels on both sides to perform at their best?"
   }
 ]
