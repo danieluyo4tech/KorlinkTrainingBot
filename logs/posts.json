@@ -831,5 +831,12 @@
     "mode": "morning",
     "track": "Solar PV Design and Installation",
     "question": "Your roof faces both east and west. What equipment allows panels on both sides to perform at their best?"
+  },
+  {
+    "timestamp": "2026-12-04T23:19:30.909015+01:00",
+    "date": "2026-12-04",
+    "mode": "evening",
+    "track": "Solar PV Design and Installation",
+    "question": "Your roof faces both east and west. What equipment allows panels on both sides to perform at their best?"
   }
 ]
