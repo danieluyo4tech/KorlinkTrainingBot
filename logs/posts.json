@@ -838,5 +838,12 @@
     "mode": "evening",
     "track": "Solar PV Design and Installation",
     "question": "Your roof faces both east and west. What equipment allows panels on both sides to perform at their best?"
+  },
+  {
+    "timestamp": "2026-12-05T12:42:49.538636+01:00",
+    "date": "2026-12-05",
+    "mode": "saturday",
+    "track": null,
+    "message": "*KORLINK TECHNOLOGIES*\n\n*SATURDAY NOTE*\n\n*Building a Personal Technical Reference*\n\nAs your technical skills expand, the volume of concepts, commands, and system configurations you encounter grows rapidly. Relying solely on memory often leads to wasting time re-researching solutions you have already worked through. Developing the habit of keeping structured notes—whether short code snippets, setup logs, or concise explanations—transforms daily practice into a long-term professional asset. As you practice this weekend, take a few minutes to document how you solved non-obvious challenges. Creating your own reference library today will save valuable time and sharpen your execution on future projects."
   }
 ]
