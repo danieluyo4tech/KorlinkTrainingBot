@@ -642,5 +642,19 @@
     "practical_challenge": "Look at nearby roofs with solar installations and observe if panels are mounted on different roof slopes or facing multiple directions.",
     "date": "2026-12-04",
     "track": "Solar PV Design and Installation"
+  },
+  {
+    "question": "You set up a new home Wi-Fi router. What is the most critical first security step?",
+    "options": [
+      "Keep factory admin details",
+      "Change default admin password",
+      "Turn off Wi-Fi daily",
+      "Hide network Wi-Fi name"
+    ],
+    "correct_option": 1,
+    "explanation": "Manufacturers assign default administrator passwords to routers, which are widely published online. If left unchanged, anyone connected to your network can log into the router, alter settings, or redirect your traffic to malicious websites. Changing the admin password immediately blocks unauthorized access to your router's management settings.",
+    "practical_challenge": "Locate the admin IP address printed on your home router label, open it in a web browser, and verify that your router's administrative password is customized.",
+    "date": "2026-12-07",
+    "track": "Cybersecurity"
   }
 ]
