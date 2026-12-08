@@ -656,5 +656,19 @@
     "practical_challenge": "Locate the admin IP address printed on your home router label, open it in a web browser, and verify that your router's administrative password is customized.",
     "date": "2026-12-07",
     "track": "Cybersecurity"
+  },
+  {
+    "question": "Your app needs instant updates when a payment provider receives money, without asking their server every few seconds.",
+    "options": [
+      "Send manual emails",
+      "Set up a webhook",
+      "Restart payment servers",
+      "Clear browser history"
+    ],
+    "correct_option": 1,
+    "explanation": "A webhook automatically pushes real-time notifications from one server to another as soon as an event happens. Instead of constantly checking for updates (polling), your app simply waits for the external service to ping it when data changes.",
+    "practical_challenge": "Check your notification settings in an app like Slack, GitHub, or Discord to see how integrations use webhooks to send automated real-time messages.",
+    "date": "2026-12-08",
+    "track": "Software Engineering"
   }
 ]

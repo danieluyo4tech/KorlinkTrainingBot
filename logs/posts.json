@@ -859,5 +859,12 @@
     "mode": "morning",
     "track": "Cybersecurity",
     "question": "You set up a new home Wi-Fi router. What is the most critical first security step?"
+  },
+  {
+    "timestamp": "2026-12-08T04:59:31.869792+01:00",
+    "date": "2026-12-08",
+    "mode": "evening",
+    "track": "Software Engineering",
+    "question": "Your app needs instant updates when a payment provider receives money, without asking their server every few seconds."
   }
 ]
