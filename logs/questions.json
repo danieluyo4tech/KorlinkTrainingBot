@@ -670,5 +670,19 @@
     "practical_challenge": "Check your notification settings in an app like Slack, GitHub, or Discord to see how integrations use webhooks to send automated real-time messages.",
     "date": "2026-12-08",
     "track": "Software Engineering"
+  },
+  {
+    "question": "Your new smart dimmer switch causes connected LED bulbs to flicker at lower light levels. How do you fix this?",
+    "options": [
+      "Increase Wi-Fi signal",
+      "Set minimum brightness threshold",
+      "Replace the internet router",
+      "Disable cloud remote access"
+    ],
+    "correct_option": 1,
+    "explanation": "LED bulbs draw very little power, and at extremely low voltage levels, they can lose stable power and flicker. Smart dimmers allow you to set a minimum brightness threshold in their app settings, keeping the light dim while staying above the flickering limit.",
+    "practical_challenge": "Open a dimmable light setting in your smart app or test dimming a bulb in your home to see if flickering occurs at the lowest brightness level.",
+    "date": "2026-12-09",
+    "track": "Smart Home Automation"
   }
 ]

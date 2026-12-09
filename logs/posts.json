@@ -873,5 +873,12 @@
     "mode": "morning",
     "track": "Software Engineering",
     "question": "Your app needs instant updates when a payment provider receives money, without asking their server every few seconds."
+  },
+  {
+    "timestamp": "2026-12-09T02:11:40.140498+01:00",
+    "date": "2026-12-09",
+    "mode": "evening",
+    "track": "Smart Home Automation",
+    "question": "Your new smart dimmer switch causes connected LED bulbs to flicker at lower light levels. How do you fix this?"
   }
 ]
