@@ -684,5 +684,19 @@
     "practical_challenge": "Open a dimmable light setting in your smart app or test dimming a bulb in your home to see if flickering occurs at the lowest brightness level.",
     "date": "2026-12-09",
     "track": "Smart Home Automation"
+  },
+  {
+    "question": "Every time your office printer restarts, computers lose connection because its address changes. What configuration fixes this?",
+    "options": [
+      "Dynamic IP assignment",
+      "Static IP address",
+      "MAC address filtering",
+      "Wi-Fi frequency boost"
+    ],
+    "correct_option": 1,
+    "explanation": "By default, routers use DHCP to assign dynamic IP addresses that can change whenever a device restarts. Setting a fixed static IP address ensures shared devices like printers remain reachable at the exact same address permanently.",
+    "practical_challenge": "Open your computer's network settings or smart device details to see if its IP address assignment is set to Automatic (DHCP) or Manual.",
+    "date": "2026-12-10",
+    "track": "Network Engineering"
   }
 ]
