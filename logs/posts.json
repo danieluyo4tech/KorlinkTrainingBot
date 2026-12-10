@@ -894,5 +894,12 @@
     "mode": "evening",
     "track": "Network Engineering",
     "question": "Every time your office printer restarts, computers lose connection because its address changes. What configuration fixes this?"
+  },
+  {
+    "timestamp": "2026-12-10T18:41:40.417440+01:00",
+    "date": "2026-12-10",
+    "mode": "morning",
+    "track": "Network Engineering",
+    "question": "Every time your office printer restarts, computers lose connection because its address changes. What configuration fixes this?"
   }
 ]
