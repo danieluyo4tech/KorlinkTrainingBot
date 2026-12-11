@@ -698,5 +698,19 @@
     "practical_challenge": "Open your computer's network settings or smart device details to see if its IP address assignment is set to Automatic (DHCP) or Manual.",
     "date": "2026-12-10",
     "track": "Network Engineering"
+  },
+  {
+    "question": "Why do installers leave a small gap of air between solar panels and your roof?",
+    "options": [
+      "Allows rainwater drainage",
+      "Cools panels with airflow",
+      "Fits larger electrical cables",
+      "Reduces wind pressure"
+    ],
+    "correct_option": 1,
+    "explanation": "Solar panels lose efficiency when they get too hot. Leaving an air gap beneath the panels allows cool air to flow underneath, carrying away heat trapped by roof tiles. This simple ventilation helps the system generate more electricity on warm days.",
+    "practical_challenge": "Look at installed solar panels on nearby roofs from the ground and observe the visible gap designed to let air circulate underneath.",
+    "date": "2026-12-11",
+    "track": "Solar PV Design and Installation"
   }
 ]

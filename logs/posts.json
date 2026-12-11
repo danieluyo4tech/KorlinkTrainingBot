@@ -901,5 +901,12 @@
     "mode": "morning",
     "track": "Network Engineering",
     "question": "Every time your office printer restarts, computers lose connection because its address changes. What configuration fixes this?"
+  },
+  {
+    "timestamp": "2026-12-11T08:28:02.211795+01:00",
+    "date": "2026-12-11",
+    "mode": "evening",
+    "track": "Solar PV Design and Installation",
+    "question": "Why do installers leave a small gap of air between solar panels and your roof?"
   }
 ]
