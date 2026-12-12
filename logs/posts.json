@@ -915,5 +915,12 @@
     "mode": "morning",
     "track": "Solar PV Design and Installation",
     "question": "Why do installers leave a small gap of air between solar panels and your roof?"
+  },
+  {
+    "timestamp": "2026-12-12T18:56:54.467765+01:00",
+    "date": "2026-12-12",
+    "mode": "saturday",
+    "track": null,
+    "message": "*KORLINK TECHNOLOGIES*\n\n*SATURDAY NOTE*\n\n*Building Without a Blueprint*\n\nFollowing a step-by-step tutorial gives a clear overview of how a system works, but true capability is formed when you implement concepts independently. Stepping away from guided instructions forces you to grapple with syntax details, edge cases, and logic gaps that passive learning often masks. As you practice this weekend, try building a small feature or configuration from scratch without referencing the solution upfront. The friction you experience during unguided practice is precisely where technical confidence and real problem-solving skills take root."
   }
 ]
