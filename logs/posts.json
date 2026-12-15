@@ -929,5 +929,12 @@
     "mode": "evening",
     "track": "Software Engineering",
     "question": "A bank transfer deducts money from account A, but crashes before reaching account B. What prevents funds from disappearing?"
+  },
+  {
+    "timestamp": "2026-12-15T23:36:56.033173+01:00",
+    "date": "2026-12-15",
+    "mode": "morning",
+    "track": "Software Engineering",
+    "question": "A bank transfer deducts money from account A, but crashes before reaching account B. What prevents funds from disappearing?"
   }
 ]
