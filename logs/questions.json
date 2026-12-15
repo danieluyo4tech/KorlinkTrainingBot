@@ -712,5 +712,19 @@
     "practical_challenge": "Look at installed solar panels on nearby roofs from the ground and observe the visible gap designed to let air circulate underneath.",
     "date": "2026-12-11",
     "track": "Solar PV Design and Installation"
+  },
+  {
+    "question": "A bank transfer deducts money from account A, but crashes before reaching account B. What prevents funds from disappearing?",
+    "options": [
+      "Increase transaction speed",
+      "Database transaction rollback",
+      "Delete recipient account",
+      "Notify bank manager"
+    ],
+    "correct_option": 1,
+    "explanation": "Database transactions treat multiple steps as a single all-or-nothing unit. If any step fails during the process, a rollback automatically restores all data to its original state, preventing partial updates or lost money.",
+    "practical_challenge": "Try sending a text message on your phone while in Airplane Mode, and watch how your device holds or marks the unsent message instead of losing it.",
+    "date": "2026-12-15",
+    "track": "Software Engineering"
   }
 ]
