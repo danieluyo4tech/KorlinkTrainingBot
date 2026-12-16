@@ -950,5 +950,12 @@
     "mode": "morning",
     "track": "Smart Home Automation",
     "question": "You want to control your smart lights using both Apple Home and Google Home without separate apps. What standard enables this?"
+  },
+  {
+    "timestamp": "2026-12-16T23:29:51.131191+01:00",
+    "date": "2026-12-16",
+    "mode": "evening",
+    "track": "Smart Home Automation",
+    "question": "You want to control your smart lights using both Apple Home and Google Home without separate apps. What standard enables this?"
   }
 ]
