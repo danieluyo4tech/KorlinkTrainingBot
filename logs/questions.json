@@ -726,5 +726,19 @@
     "practical_challenge": "Try sending a text message on your phone while in Airplane Mode, and watch how your device holds or marks the unsent message instead of losing it.",
     "date": "2026-12-15",
     "track": "Software Engineering"
+  },
+  {
+    "question": "You want to control your smart lights using both Apple Home and Google Home without separate apps. What standard enables this?",
+    "options": [
+      "Z-Wave protocol",
+      "Matter standard",
+      "Bluetooth pairing",
+      "Powerline networking"
+    ],
+    "correct_option": 2,
+    "explanation": "Matter is a universal smart home standard supported by major brands like Apple, Google, Amazon, and Samsung. It allows compatible smart devices to connect locally and be controlled simultaneously across different smartphone apps and smart home platforms.",
+    "practical_challenge": "Look at the box, manual, or app settings of a smart device to see if it displays the official Matter logo or setup code.",
+    "date": "2026-12-16",
+    "track": "Smart Home Automation"
   }
 ]
