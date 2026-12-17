@@ -740,5 +740,19 @@
     "practical_challenge": "Look at the box, manual, or app settings of a smart device to see if it displays the official Matter logo or setup code.",
     "date": "2026-12-16",
     "track": "Smart Home Automation"
+  },
+  {
+    "question": "Your download speeds are fast, but your online voice call suffers constant delay. What network measurement is causing this issue?",
+    "options": [
+      "High network latency",
+      "Low download bandwidth",
+      "Weak security key",
+      "Incorrect gateway address"
+    ],
+    "correct_option": 1,
+    "explanation": "Latency measures the time it takes for data to travel from your device to a server and back. While high bandwidth allows large files to download quickly, high latency creates noticeable lag and delay during real-time activities like voice calls and online gaming.",
+    "practical_challenge": "Open a command prompt or terminal on your computer, type ping google.com, and check the response time measured in milliseconds.",
+    "date": "2026-12-17",
+    "track": "Network Engineering"
   }
 ]

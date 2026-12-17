@@ -957,5 +957,12 @@
     "mode": "evening",
     "track": "Smart Home Automation",
     "question": "You want to control your smart lights using both Apple Home and Google Home without separate apps. What standard enables this?"
+  },
+  {
+    "timestamp": "2026-12-17T10:15:07.222720+01:00",
+    "date": "2026-12-17",
+    "mode": "morning",
+    "track": "Network Engineering",
+    "question": "Your download speeds are fast, but your online voice call suffers constant delay. What network measurement is causing this issue?"
   }
 ]
