@@ -978,5 +978,12 @@
     "mode": "morning",
     "track": "Solar PV Design and Installation",
     "question": "What is the primary role of a solar charge controller placed between solar panels and batteries?"
+  },
+  {
+    "timestamp": "2026-12-18T20:29:33.228788+01:00",
+    "date": "2026-12-18",
+    "mode": "evening",
+    "track": "Solar PV Design and Installation",
+    "question": "What is the primary role of a solar charge controller placed between solar panels and batteries?"
   }
 ]
