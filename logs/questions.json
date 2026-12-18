@@ -754,5 +754,19 @@
     "practical_challenge": "Open a command prompt or terminal on your computer, type ping google.com, and check the response time measured in milliseconds.",
     "date": "2026-12-17",
     "track": "Network Engineering"
+  },
+  {
+    "question": "What is the primary role of a solar charge controller placed between solar panels and batteries?",
+    "options": [
+      "Converts DC to AC",
+      "Prevents battery overcharging",
+      "Tracks sun position",
+      "Increases sunlight absorption"
+    ],
+    "correct_option": 1,
+    "explanation": "A solar charge controller regulates the voltage and current coming from solar panels before reaching the batteries. Its primary job is to stop batteries from overcharging during peak sun hours and prevent power from draining back into the panels at night, ensuring battery safety and longevity.",
+    "practical_challenge": "Check the label on a portable power bank or battery charger at home to see if it lists overcharge protection features.",
+    "date": "2026-12-18",
+    "track": "Solar PV Design and Installation"
   }
 ]
