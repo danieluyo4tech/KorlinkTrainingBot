@@ -768,5 +768,19 @@
     "practical_challenge": "Check the label on a portable power bank or battery charger at home to see if it lists overcharge protection features.",
     "date": "2026-12-18",
     "track": "Solar PV Design and Installation"
+  },
+  {
+    "question": "How do teams release software updates instantly with zero downtime and the ability to immediately revert if bugs occur?",
+    "options": [
+      "Shut down live servers",
+      "Use blue-green deployment",
+      "Edit production code directly",
+      "Force all users offline"
+    ],
+    "correct_option": 1,
+    "explanation": "Blue-green deployment runs two identical environments side by side. New updates are installed on the idle environment, tested, and live traffic is then instantly routed to it. If something breaks, traffic switches back immediately.",
+    "practical_challenge": "Notice how software like Google Chrome or Spotify updates in the background without interrupting your active session, applying the new version seamlessly when you restart.",
+    "date": "2026-12-22",
+    "track": "Software Engineering"
   }
 ]
