@@ -1006,5 +1006,12 @@
     "mode": "evening",
     "track": "Software Engineering",
     "question": "How do teams release software updates instantly with zero downtime and the ability to immediately revert if bugs occur?"
+  },
+  {
+    "timestamp": "2026-12-23T10:34:11.835250+01:00",
+    "date": "2026-12-23",
+    "mode": "morning",
+    "track": "Smart Home Automation",
+    "question": "Your new smart video doorbell makes your indoor mechanical chime hum continuously. What missing piece causes this issue?"
   }
 ]

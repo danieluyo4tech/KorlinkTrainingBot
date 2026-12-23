@@ -782,5 +782,19 @@
     "practical_challenge": "Notice how software like Google Chrome or Spotify updates in the background without interrupting your active session, applying the new version seamlessly when you restart.",
     "date": "2026-12-22",
     "track": "Software Engineering"
+  },
+  {
+    "question": "Your new smart video doorbell makes your indoor mechanical chime hum continuously. What missing piece causes this issue?",
+    "options": [
+      "Wi-Fi signal booster",
+      "Chime power module",
+      "Cloud storage plan",
+      "Ethernet network adapter"
+    ],
+    "correct_option": 1,
+    "explanation": "Smart video doorbells draw constant electrical power through existing doorbell wires. Without the included chime power module installed inside your indoor chime box, continuous current flows through the mechanical chime coil, causing it to hum or vibrate constantly.",
+    "practical_challenge": "Check your doorbell chime box or user manual to see if a small bypass device or power module is installed across the chime terminals.",
+    "date": "2026-12-23",
+    "track": "Smart Home Automation"
   }
 ]
