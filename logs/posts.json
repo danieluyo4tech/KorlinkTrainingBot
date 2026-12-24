@@ -1027,5 +1027,12 @@
     "mode": "morning",
     "track": "Network Engineering",
     "question": "You want visitors to use your Wi-Fi without accessing confidential company files. What network feature should you enable?"
+  },
+  {
+    "timestamp": "2026-12-24T21:27:43.543091+01:00",
+    "date": "2026-12-24",
+    "mode": "evening",
+    "track": "Network Engineering",
+    "question": "You want visitors to use your Wi-Fi without accessing confidential company files. What network feature should you enable?"
   }
 ]
