@@ -1020,5 +1020,12 @@
     "mode": "evening",
     "track": "Smart Home Automation",
     "question": "Your new smart video doorbell makes your indoor mechanical chime hum continuously. What missing piece causes this issue?"
+  },
+  {
+    "timestamp": "2026-12-24T10:49:56.502102+01:00",
+    "date": "2026-12-24",
+    "mode": "morning",
+    "track": "Network Engineering",
+    "question": "You want visitors to use your Wi-Fi without accessing confidential company files. What network feature should you enable?"
   }
 ]

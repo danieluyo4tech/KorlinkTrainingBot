@@ -796,5 +796,19 @@
     "practical_challenge": "Check your doorbell chime box or user manual to see if a small bypass device or power module is installed across the chime terminals.",
     "date": "2026-12-23",
     "track": "Smart Home Automation"
+  },
+  {
+    "question": "You want visitors to use your Wi-Fi without accessing confidential company files. What network feature should you enable?",
+    "options": [
+      "MAC filtering",
+      "Guest network isolation",
+      "Port forwarding",
+      "Static IP routing"
+    ],
+    "correct_option": 1,
+    "explanation": "Guest network isolation separates visitor traffic from your main network. Even though guests share your internet connection, network segmentation prevents their devices from discovering or accessing internal file servers, printers, and company computers.",
+    "practical_challenge": "Check your home or office router settings to see if a separate guest Wi-Fi network is available.",
+    "date": "2026-12-24",
+    "track": "Network Engineering"
   }
 ]
