@@ -1034,5 +1034,12 @@
     "mode": "evening",
     "track": "Network Engineering",
     "question": "You want visitors to use your Wi-Fi without accessing confidential company files. What network feature should you enable?"
+  },
+  {
+    "timestamp": "2026-12-25T10:52:50.447345+01:00",
+    "date": "2026-12-25",
+    "mode": "morning",
+    "track": "Solar PV Design and Installation",
+    "question": "Draining an off-grid solar battery completely to zero percent every night causes which major long-term problem?"
   }
 ]

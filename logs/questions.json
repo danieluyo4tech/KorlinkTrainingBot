@@ -810,5 +810,19 @@
     "practical_challenge": "Check your home or office router settings to see if a separate guest Wi-Fi network is available.",
     "date": "2026-12-24",
     "track": "Network Engineering"
+  },
+  {
+    "question": "Draining an off-grid solar battery completely to zero percent every night causes which major long-term problem?",
+    "options": [
+      "Faster panel charging",
+      "Shorter battery lifespan",
+      "Higher array voltage",
+      "Inverter power loss"
+    ],
+    "correct_option": 1,
+    "explanation": "Draining batteries completely creates heavy chemical stress on internal components. Keeping discharges within recommended limits—known as Depth of Discharge—prevents premature degradation and ensures your solar energy storage lasts for years.",
+    "practical_challenge": "Check the battery settings or user manual of a portable power station, phone, or laptop to see if it offers a charge limit feature.",
+    "date": "2026-12-25",
+    "track": "Solar PV Design and Installation"
   }
 ]
