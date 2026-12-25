@@ -1041,5 +1041,12 @@
     "mode": "morning",
     "track": "Solar PV Design and Installation",
     "question": "Draining an off-grid solar battery completely to zero percent every night causes which major long-term problem?"
+  },
+  {
+    "timestamp": "2026-12-25T21:24:51.877888+01:00",
+    "date": "2026-12-25",
+    "mode": "evening",
+    "track": "Solar PV Design and Installation",
+    "question": "Draining an off-grid solar battery completely to zero percent every night causes which major long-term problem?"
   }
 ]
