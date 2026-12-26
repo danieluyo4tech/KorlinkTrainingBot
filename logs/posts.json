@@ -1048,5 +1048,12 @@
     "mode": "evening",
     "track": "Solar PV Design and Installation",
     "question": "Draining an off-grid solar battery completely to zero percent every night causes which major long-term problem?"
+  },
+  {
+    "timestamp": "2026-12-26T10:42:14.924826+01:00",
+    "date": "2026-12-26",
+    "mode": "saturday",
+    "track": null,
+    "message": "*KORLINK TECHNOLOGIES*\n\n*SATURDAY NOTE*\n\n*Developing Systematic Debugging Habits*\n\nEncountering technical errors is often viewed as a disruption, but reading diagnostic logs systematically is one of the most effective ways to deepen your understanding of how systems actually function. When code breaks or a deployment fails, error messages provide exact feedback on where expectations deviate from execution. Instead of quickly searching for a fix, take time to trace the call stack, verify assumptions, and isolate the root cause methodically. Developing patience with error output transforms troubleshooting from a trial-and-error exercise into a structured technical skill that will serve you throughout your career."
   }
 ]
