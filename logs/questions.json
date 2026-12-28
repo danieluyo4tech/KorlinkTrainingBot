@@ -824,5 +824,19 @@
     "practical_challenge": "Check the battery settings or user manual of a portable power station, phone, or laptop to see if it offers a charge limit feature.",
     "date": "2026-12-25",
     "track": "Solar PV Design and Installation"
+  },
+  {
+    "question": "You receive a text message saying a delivery package is delayed, containing a link to update your address. What should you do?",
+    "options": [
+      "Click the tracking link",
+      "Delete and check officially",
+      "Reply asking for details",
+      "Forward to your contacts"
+    ],
+    "correct_option": 1,
+    "explanation": "Attackers use fake delivery notifications—known as smishing—to trick you into entering personal details or payment information on counterfeit websites. Legitimate postal services won't ask for sensitive information via text links. Always check your delivery status directly on the official company app or website using your original tracking number.",
+    "practical_challenge": "Check your messaging app settings to see if your phone has built-in spam protection or link preview features enabled for SMS.",
+    "date": "2026-12-28",
+    "track": "Cybersecurity"
   }
 ]
