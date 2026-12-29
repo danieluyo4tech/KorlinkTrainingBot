@@ -1083,5 +1083,12 @@
     "mode": "morning",
     "track": "Software Engineering",
     "question": "How do developers stop an online store from making hundreds of database requests while a customer types a search term?"
+  },
+  {
+    "timestamp": "2026-12-29T22:44:42.436842+01:00",
+    "date": "2026-12-29",
+    "mode": "evening",
+    "track": "Software Engineering",
+    "question": "How do developers stop an online store from making hundreds of database requests while a customer types a search term?"
   }
 ]
