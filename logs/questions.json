@@ -838,5 +838,19 @@
     "practical_challenge": "Check your messaging app settings to see if your phone has built-in spam protection or link preview features enabled for SMS.",
     "date": "2026-12-28",
     "track": "Cybersecurity"
+  },
+  {
+    "question": "How do developers stop an online store from making hundreds of database requests while a customer types a search term?",
+    "options": [
+      "Disable search suggestions",
+      "Use input debouncing",
+      "Increase keyboard speed",
+      "Clear browser cache"
+    ],
+    "correct_option": 1,
+    "explanation": "Debouncing delays executing a function until the user stops typing for a brief moment, like 300 milliseconds. This reduces dozens of rapid database requests down to just one clean search query, saving server resources and improving performance.",
+    "practical_challenge": "Open Google or Amazon, start typing a word quickly, and observe how suggestions wait until you pause typing before updating.",
+    "date": "2026-12-29",
+    "track": "Software Engineering"
   }
 ]
