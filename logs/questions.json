@@ -852,5 +852,19 @@
     "practical_challenge": "Open Google or Amazon, start typing a word quickly, and observe how suggestions wait until you pause typing before updating.",
     "date": "2026-12-29",
     "track": "Software Engineering"
+  },
+  {
+    "question": "Your smart lock auto-locks after one minute, but frequently extends its deadbolt while the door is still wide open. What resolves this?",
+    "options": [
+      "Upgrade home router",
+      "Add door contact sensor",
+      "Recharge lock batteries",
+      "Enable remote access"
+    ],
+    "correct_option": 1,
+    "explanation": "Timer-based auto-locking doesn't know the physical position of the door. Pairing a door contact sensor allows the lock automation to verify the door is fully closed before extending the deadbolt.",
+    "practical_challenge": "Check your smart lock settings or door sensors to see if your door automations rely on fixed timers or physical status sensors.",
+    "date": "2026-12-30",
+    "track": "Smart Home Automation"
   }
 ]

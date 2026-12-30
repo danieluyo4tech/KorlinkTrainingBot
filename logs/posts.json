@@ -1090,5 +1090,12 @@
     "mode": "evening",
     "track": "Software Engineering",
     "question": "How do developers stop an online store from making hundreds of database requests while a customer types a search term?"
+  },
+  {
+    "timestamp": "2026-12-30T11:17:08.551487+01:00",
+    "date": "2026-12-30",
+    "mode": "morning",
+    "track": "Smart Home Automation",
+    "question": "Your smart lock auto-locks after one minute, but frequently extends its deadbolt while the door is still wide open. What resolves this?"
   }
 ]
