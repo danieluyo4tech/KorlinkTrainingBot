@@ -1111,5 +1111,12 @@
     "mode": "morning",
     "track": "Network Engineering",
     "question": "You run a 150-metre standard Ethernet cable to an outbuilding, but the connection keeps failing. What is causing this failure?"
+  },
+  {
+    "timestamp": "2026-12-31T22:12:21.524876+01:00",
+    "date": "2026-12-31",
+    "mode": "evening",
+    "track": "Network Engineering",
+    "question": "You run a 150-metre standard Ethernet cable to an outbuilding, but the connection keeps failing. What is causing this failure?"
   }
 ]
