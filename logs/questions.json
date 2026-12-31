@@ -866,5 +866,19 @@
     "practical_challenge": "Check your smart lock settings or door sensors to see if your door automations rely on fixed timers or physical status sensors.",
     "date": "2026-12-30",
     "track": "Smart Home Automation"
+  },
+  {
+    "question": "You run a 150-metre standard Ethernet cable to an outbuilding, but the connection keeps failing. What is causing this failure?",
+    "options": [
+      "IP address conflict",
+      "Exceeded distance limit",
+      "Incorrect Wi-Fi channel",
+      "Port forwarding error"
+    ],
+    "correct_option": 1,
+    "explanation": "Standard copper Ethernet cables have a maximum reliable signal limit of 100 metres. Beyond this distance, electrical signals weaken significantly, causing lost data and dropped connections. For distances over 100 metres, fiber optic cables or network repeaters are required.",
+    "practical_challenge": "Check the printed text along the side of an Ethernet cable near you to find its category rating, such as Cat5e or Cat6.",
+    "date": "2026-12-31",
+    "track": "Network Engineering"
   }
 ]
