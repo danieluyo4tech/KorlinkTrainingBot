@@ -880,5 +880,19 @@
     "practical_challenge": "Check the printed text along the side of an Ethernet cable near you to find its category rating, such as Cat5e or Cat6.",
     "date": "2026-12-31",
     "track": "Network Engineering"
+  },
+  {
+    "question": "Why can solar panels produce unexpectedly high voltage on a freezing cold, sunny winter morning?",
+    "options": [
+      "Sunlight becomes more intense",
+      "Cold temperatures increase voltage",
+      "Batteries draw extra power",
+      "Grid pressure forces current"
+    ],
+    "correct_option": 1,
+    "explanation": "Solar panel voltage increases as temperatures drop. Because semiconductor materials operate more efficiently when cold, a clear, freezing winter morning produces higher voltage than a hot summer day. Designers must calculate this cold-weather boost to prevent damaging the inverter.",
+    "practical_challenge": "Look up any solar panel datasheet online and locate the Temperature Coefficient of Voc to see how voltage changes with temperature.",
+    "date": "2027-01-01",
+    "track": "Solar PV Design and Installation"
   }
 ]

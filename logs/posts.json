@@ -1118,5 +1118,12 @@
     "mode": "evening",
     "track": "Network Engineering",
     "question": "You run a 150-metre standard Ethernet cable to an outbuilding, but the connection keeps failing. What is causing this failure?"
+  },
+  {
+    "timestamp": "2027-01-01T11:40:17.045283+01:00",
+    "date": "2027-01-01",
+    "mode": "morning",
+    "track": "Solar PV Design and Installation",
+    "question": "Why can solar panels produce unexpectedly high voltage on a freezing cold, sunny winter morning?"
   }
 ]
