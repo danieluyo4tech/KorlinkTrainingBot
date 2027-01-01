@@ -1125,5 +1125,12 @@
     "mode": "morning",
     "track": "Solar PV Design and Installation",
     "question": "Why can solar panels produce unexpectedly high voltage on a freezing cold, sunny winter morning?"
+  },
+  {
+    "timestamp": "2027-01-01T22:35:19.548726+01:00",
+    "date": "2027-01-01",
+    "mode": "evening",
+    "track": "Solar PV Design and Installation",
+    "question": "Why can solar panels produce unexpectedly high voltage on a freezing cold, sunny winter morning?"
   }
 ]
